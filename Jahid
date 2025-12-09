@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Shop Checklist</title>
+  <style>
+    body { font-family: Arial; padding: 20px; }
+    h2 { color: green; }
+  </style>
+</head>
+<body>
+  <h2>My Shop Daily Checklist</h2>
+
+  <ul>
+    <li><input type="checkbox"> দোকান পরিষ্কার</li>
+    <li><input type="checkbox"> মাল স্টক চেক</li>
+    <li><input type="checkbox"> বাইক/স্কুটার চেক</li>
+    <li><input type="checkbox"> চার্জ চেক</li>
+    <li><input type="checkbox"> ক্যাশ কাউন্ট</li>
+  </ul>
+</body>
+</html>
